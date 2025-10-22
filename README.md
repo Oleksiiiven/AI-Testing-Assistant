@@ -1,3 +1,4 @@
+
 # AI Testing Assistant - Fixed Version
 
 ## 🚀 What Was Fixed
@@ -318,3 +319,7 @@ python app.py
 
 **Last Updated**: October 22, 2025
 **Version**: 2.0 (Fixed)
+=======
+# AI-Testing-Assistant
+Professional Automated Testing with Multi-Agent Architecture &amp; RAG
+>>>>>>> 2fc918498fb0e8f14442b3e709bc9ccfbe941dd6
